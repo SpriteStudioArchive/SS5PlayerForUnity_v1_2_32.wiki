@@ -1,0 +1,59 @@
+### はじめに
+- [ライセンス](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/blob/master/LICENSE)
+
+### Ver.1.2.x以前
+- [SSPlayer for Unity との違い](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki#different-SSPU)
+- [v1.1からv1.2への移行マニュアル](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/v1.1--%E3%81%8B%E3%82%89--v1.2-%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
+- [v1.0からv1.1への移行マニュアル](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/v1.0--%E3%81%8B%E3%82%89--v1.1-%E3%81%B8%E3%81%AE%E7%A7%BB%E8%A1%8C%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
+- [実験機能について](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/about_experimental_feature)
+- [Ver1.2.3概要](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/v1.2.3%E3%81%AE%E6%A6%82%E8%A6%81)
+- [v1.2.xのSS5.5インポート対応パッチについて](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/v1.2.x%E3%81%AESS5.5%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E5%AF%BE%E5%BF%9C%E3%83%91%E3%83%83%E3%83%81%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+
+### Ver.1.3.x以降
+- [v1.3.xについて](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/SS5Player-for-Unity-1.3.x%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
+
+### アップデート
+- [更新履歴master](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/commits/master)
+- [更新履歴develop](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/commits/develop)
+- [既知の不具合](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/issues?labels=bug&page=1&state=open)
+- [未対応の課題](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/issues?q=is%3Aopen+-label%3Aquestion+-label%3Abug)
+
+### 使い方
+- [インポート手順](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E6%89%8B%E9%A0%86)
+- [バッチインポート機能]( https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%83%90%E3%83%83%E3%83%81%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E6%A9%9F%E8%83%BD)
+- [制御用プレハブの役割と使い方](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E6%89%8B%E9%A0%86#Memo-Control-Prefab)
+- [アニメーションの再生](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F)
+- [アニメーションの設定](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#Setting-Animation)
+ - [ルートパーツ用の設定](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#Setting-Animation-Root)
+ - [スプライトパーツ用の設定](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#Setting-Animation-Sprite)
+ - [View用の設定](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#Setting-Animation-View)
+- [アニメーションの操作](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#Control-Animation)
+- [スクリプトリファレンス](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9)
+- [スクリプトリファレンス(Ver.1.3.x用)](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%82%B9%E3%82%AF%E3%83%AA%E3%83%97%E3%83%88%E3%83%AA%E3%83%95%E3%82%A1%E3%83%AC%E3%83%B3%E3%82%B9-Ver.1.3.x%E7%94%A8)
+- [何も表示されない場合](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%82%A2%E3%83%8B%E3%83%A1%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%81%AE%E5%86%8D%E7%94%9F#Setting-nodisplay)  
+- [NGUIとの共存方法について](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/NGUI%E3%81%A8%E3%81%AE%E5%85%B1%E5%AD%98%E6%96%B9%E6%B3%95%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)  
+- [Prefabの圧縮機能について](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/Prefab%E3%81%AE%E5%9C%A7%E7%B8%AE%E6%A9%9F%E8%83%BD%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)  
+
+### ご注意
+- [Unity上で必要な設定について](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Script-Order)
+- [プロジェクトのスクリプト改行設定について](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Script-ReturnCode)
+- [当たり判定について](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Usable-Collider)
+- [制御用プレハブの更新について](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Updating-Control-Prefab)
+- [アニメーションのラベル名について](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Names)
+- [再生フレームの検知について](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-GetNowFrame)
+- [シーンセーブ時などに出るWarningについて](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Warning)
+- [SS5での非表示方法の違いについて](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Hide)
+- [別アニメーションの付加について](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%81%94%E6%B3%A8%E6%84%8F#Caution-Label-Child)
+
+### ダウンロード
+- [安定版](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/blob/master/SS5PlayerForUnity_v1.2.29.unitypackage?raw=true)
+- [最新の開発版](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/archive/develop.zip)
+
+### [お問い合わせ](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki#inquiry)
+- <a href="https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/labels/question" target="_blank">FAQ</a>
+- [不具合を報告する]
+(https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki#report_issue_bug)
+- [質問を投稿する]
+(https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki#report_issue_question)
+- [要望を投稿する]
+(https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki#report_issue_request)
