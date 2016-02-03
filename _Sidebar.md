@@ -13,10 +13,10 @@
 - [v1.3.xについて](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/SS5Player-for-Unity-1.3.x%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6)
 
 ### アップデート
-- [更新履歴master](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/commits/master)
-- [更新履歴develop](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/commits/develop)
-- [既知の不具合](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/issues?labels=bug&page=1&state=open)
-- [未対応の課題](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/issues?q=is%3Aopen+-label%3Aquestion+-label%3Abug)
+- [更新履歴master](https://github.com/SpriteStudio/SS5PlayerForUnity/commits/master)
+- [更新履歴develop](https://github.com/SpriteStudio/SS5PlayerForUnity/commits/develop)
+- [既知の不具合](https://github.com/SpriteStudio/SS5PlayerForUnity/issues?labels=bug&page=1&state=open)
+- [未対応の課題](https://github.com/SpriteStudio/SS5PlayerForUnity/issues?q=is%3Aopen+-label%3Aquestion+-label%3Abug)
 
 ### 使い方
 - [インポート手順](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AE%E3%82%A4%E3%83%B3%E3%83%9D%E3%83%BC%E3%83%88%E6%89%8B%E9%A0%86)
@@ -50,7 +50,7 @@
 - [最新の開発版](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/archive/develop.zip)
 
 ### [お問い合わせ](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki#inquiry)
-- <a href="https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/labels/question" target="_blank">FAQ</a>
+- <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question" target="_blank">FAQ</a>
 - [不具合を報告する]
 (https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/wiki#report_issue_bug)
 - [質問を投稿する]

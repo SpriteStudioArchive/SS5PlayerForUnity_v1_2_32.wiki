@@ -10,7 +10,7 @@ SpriteStudioArchiveはGithubで公開されているSpriteStudioに関連する�
 旧バージョンのドキュメントを参照するためのアーカイブアカウントです。  
 このwikiにかれてる情報は旧バージョンの内容となります。  
 ソースコードはオリジナルリポジトリのタグ（バージョン番号）から取得してください。  
-最新情報は[SpriteStudioSDK](https://github.com/SpriteStudioArchive/SpriteStudio5-SDK/wiki)を参照してください。  
+最新情報は[SpriteStudioSDK](https://github.com/SpriteStudio/SpriteStudio5-SDK/wiki)を参照してください。  
 一部リンクが切れている箇所がございます。ご了承ください。  
 
 
@@ -27,7 +27,7 @@ SpriteStudioArchiveはGithubで公開されているSpriteStudioに関連する�
 ## バージョン1.2.16概要
 
 SS5Player for Unityの本バージョンは、先までの正式公開（Masterブランチ）版の「1.2.3」と比較して下記の点が変更されております。  
-- Ver.1.2.3からの累積バグ修正（更新内容詳細については、[こちらを参照してください。](https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/issues/132)）  
+- Ver.1.2.3からの累積バグ修正（更新内容詳細については、[こちらを参照してください。](https://github.com/SpriteStudio/SS5PlayerForUnity/issues/132)）  
 - Viewに付いている描画マネージャに対して、描画に使用するRenderQueueの初期値をスクリプトからランタイムで指定可能な機能追加（例えばNGUIなどとの表示プライオリティ共有などに使用可能な機能です）  
 - 静的アニメーションデータの圧縮機能追加  
 本圧縮機能は、現在インポート時に直接行えるようにはなっておりません。本件は今月中をめどにインポート時に行えるよう対応する予定です（Ver.1.2.17以降のバージョンで対応を予定しています）。  
@@ -65,10 +65,10 @@ SpriteStudio5.5の新機能に対応したSS5Player For Unityをv1.3.0としてp
 
 ## <a name="inquiry">お問い合わせ
 
-### <a href="https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/issues" target="_blank">まずこちらのリンクからIssuesページを開き過去に投稿されたFAQをご確認ください。</a>
-<a href="https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/labels/question" target="_blank">Issuesページの質問だけ表示する場合はこちら</a>  
-<a href="https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/labels/bug" target="_blank">Issuesページの不具合だけ表示する場合はこちら</a>  
-<a href="https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/labels/request" target="_blank">Issuesページの要望だけ表示する場合はこちら</a>  
+### <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/issues" target="_blank">まずこちらのリンクからIssuesページを開き過去に投稿されたFAQをご確認ください。</a>
+<a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/question" target="_blank">Issuesページの質問だけ表示する場合はこちら</a>  
+<a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/bug" target="_blank">Issuesページの不具合だけ表示する場合はこちら</a>  
+<a href="https://github.com/SpriteStudio/SS5PlayerForUnity/labels/request" target="_blank">Issuesページの要望だけ表示する場合はこちら</a>  
 同じ内容の質問があった場合、何か追加情報がある場合はコメントに書いて下さい。  
 
 ### 質問、不具合、要望を投稿する方法
@@ -82,7 +82,7 @@ SpriteStudio5.5の新機能に対応したSS5Player For Unityをv1.3.0としてp
 - 投稿する  
 Title欄に先頭にバージョン番号をvX.X.Xとつけて概要を記入し、Leave a comment に詳細を記入します。  
 [Submit new issue] ボタンを押して完了です。後ほど担当者が確認しコメントいたします。  
-  - <a href="https://github.com/SpriteStudioArchive/SS5PlayerForUnity_v1_2_32/issues/" target="_blank">こちらのリンクからIssuesページを開き</a>緑の[New Issue]ボタンを押すと投稿フォームが開きます。  
+  - <a href="https://github.com/SpriteStudio/SS5PlayerForUnity/issues/" target="_blank">こちらのリンクからIssuesページを開き</a>緑の[New Issue]ボタンを押すと投稿フォームが開きます。  
 ![New Issueボタン](https://raw.githubusercontent.com/wiki/SpriteStudio/SpriteStudio5-SDK/image/newissue.png)
 
 - 再現データの添付が必要な場合  
